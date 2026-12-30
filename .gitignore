@@ -1,0 +1,9 @@
+# Build artifacts & secrets
+android-build/out/
+android-build/assets/
+android-build/debug.keystore
+android-build/__pycache__/
+*.apk
+*.idsig
+.DS_Store
+Thumbs.db
